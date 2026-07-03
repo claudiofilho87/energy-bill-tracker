@@ -1,22 +1,21 @@
-﻿
-Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Presentation", "EnergyBillTracker.Presentation\EnergyBillTracker.Presentation.csproj", "{AA4935DE-DE83-4B64-B3B8-3D091DC7B5EC}"
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Presentation", "src\EnergyBillTracker.Presentation\EnergyBillTracker.Presentation.csproj", "{AA4935DE-DE83-4B64-B3B8-3D091DC7B5EC}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{7D8AA7DB-5D6C-466D-B3BF-66A4AF32E86B}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{F3D47B6B-D030-45DA-B686-BA133EFB7483}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Domain", "EnergyBillTracker.Domain\EnergyBillTracker.Domain.csproj", "{760BB554-0C3A-4428-9F3D-302FE09A5E6B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Domain", "src\EnergyBillTracker.Domain\EnergyBillTracker.Domain.csproj", "{760BB554-0C3A-4428-9F3D-302FE09A5E6B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Application", "EnergyBillTracker.Application\EnergyBillTracker.Application.csproj", "{DAC7FE31-C9B7-473E-A732-E8CD51E92E18}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Application", "src\EnergyBillTracker.Application\EnergyBillTracker.Application.csproj", "{DAC7FE31-C9B7-473E-A732-E8CD51E92E18}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Infrastructure", "EnergyBillTracker.Infrastructure\EnergyBillTracker.Infrastructure.csproj", "{E30F4A61-0F4C-4AE2-8A3C-5B4A790EF5D4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Infrastructure", "src\EnergyBillTracker.Infrastructure\EnergyBillTracker.Infrastructure.csproj", "{E30F4A61-0F4C-4AE2-8A3C-5B4A790EF5D4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Domain.Tests", "EnergyBillTracker.Domain.Tests\EnergyBillTracker.Domain.Tests.csproj", "{E717144C-0865-49A2-84CA-9216C5E7BBDF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Domain.Tests", "tests\EnergyBillTracker.Domain.Tests\EnergyBillTracker.Domain.Tests.csproj", "{E717144C-0865-49A2-84CA-9216C5E7BBDF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Application.Tests", "EnergyBillTracker.Application.Tests\EnergyBillTracker.Application.Tests.csproj", "{F1AFADF4-D109-430D-AA1C-CABD8C7B927E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Application.Tests", "tests\EnergyBillTracker.Application.Tests\EnergyBillTracker.Application.Tests.csproj", "{F1AFADF4-D109-430D-AA1C-CABD8C7B927E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Infrastructure.Tests", "EnergyBillTracker.Infrastructure.Tests\EnergyBillTracker.Infrastructure.Tests.csproj", "{5EACA4B6-BA91-4BE9-B002-D947043AF4DD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnergyBillTracker.Infrastructure.Tests", "tests\EnergyBillTracker.Infrastructure.Tests\EnergyBillTracker.Infrastructure.Tests.csproj", "{5EACA4B6-BA91-4BE9-B002-D947043AF4DD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
